@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="electrium.png">
 <title>Timeline | Electrium</title>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="style.css" as="style" fetchpriority="high">
+<link rel="stylesheet" href="style.css" fetchpriority="high">
 </head>
 
-<body>
+<body class="page page-timeline">
 
 
 <nav>
@@ -20,7 +22,7 @@
 <ul class="nav-links">
 <li><a href="index.html">Home</a></li>
 <li><a href="about.html">About</a></li>
-<li><a href="timeline.html">Timeline</a></li>
+<li><a href="timeline.html" aria-current="page">Timeline</a></li>
 <li><a href="organizations.html">Organizations</a></li>
 <li><a href="rnd.html">R&D</a></li>
 <li><a href="members.html">Members</a></li>
@@ -31,13 +33,15 @@
 
 
 
-<section class="section">
+<main class="section page-section page-timeline">
 
-<h2 class="section-title">Electrium Timeline</h2>
-
-<p class="section-subtitle">
-From Oppinginca in 2019 to the dissolution of the CCE in 2026.
-</p>
+<header class="page-intro">
+<div class="page-intro-copy">
+<h1 class="section-title">Electrium Timeline</h1>
+<p class="section-subtitle">From Oppinginca in 2019 to the dissolution of the CCE in 2026.</p>
+</div>
+<div class="page-intro-mark" aria-hidden="true"><span>T</span><small>05 / 05</small></div>
+</header>
 
 <div class="timeline">
 
@@ -1277,13 +1281,13 @@ Mid 2026
 
 </div>
 
-</section>
+</main>
 
 
 
 <footer>
 <h2>Electrium</h2>
-<p>From the earliest experiments to Gen Elevate.</p>
+<p>Allium + Electrovation · Est. 2026</p>
 <p>© 2026 Electrium</p>
 </footer>
 
